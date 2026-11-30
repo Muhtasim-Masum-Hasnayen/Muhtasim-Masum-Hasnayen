@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="assets/banner.svg" alt="Muhtasim Masum Hasnayen — CSE Engineer | Major Data Science (NLP Domain)" width="100%"/>
-
+[![জাতীয় সংগীত বাজান](./assets/bangla-play-button.svg)](./assets/amar-shonar-bangla.mp3)
 <br/>
 
 <img src="assets/roles.svg" alt="CSE Engineer · Data Science · NLP · QA Automation · Web Developer" width="720"/>
