@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="assets/banner.svg" alt="Muhtasim Masum Hasnayen — CSE Engineer | Major Data Science (NLP Domain)" width="100%"/>
-<a href="assets/amar-shonar-bangla.mpeg">
+<a href="assets/amar-shonar-bangla.mp3">
   <img src="assets/bangla-play-button.svg" width="220" alt="Play National Anthem"/>
 </a>
 
